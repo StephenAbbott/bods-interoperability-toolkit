@@ -71,7 +71,7 @@ BODS acts as an **interoperability layer** between beneficial ownership data and
 
 ### Demos & applications
 
-- **OpenCheck** — [github.com/StephenAbbott/opencheck](https://github.com/StephenAbbott/opencheck) · [live demo](https://opencheck.onrender.com/) — LEI-anchored customer due diligence demo: fans out across 7 open data sources into BODS v0.4 with deterministic AMLA / FATF risk signals
+- **OpenCheck** — [github.com/StephenAbbott/opencheck](https://github.com/StephenAbbott/opencheck) · [live demo](https://opencheck.onrender.com/) — LEI-anchored customer due diligence demo: fans out across national registers and open data sources, transforming corporate information into BODS v0.4 with deterministic AMLA / FATF risk signals
 
 ### Core validation & interaction
 
