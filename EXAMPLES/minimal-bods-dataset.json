@@ -1,15 +1,19 @@
 [
   {
-    "statementId": "openownership-register-entity-001",
+    "statementId": "1dc0e987-5c57-4a33-b3b3-0ee5a0c7f0a1",
+    "declarationSubject": "acme-holdings-ltd",
     "statementDate": "2024-01-15",
-    "recordId": "acme-holdings-ltd-record",
+    "recordId": "acme-holdings-ltd",
+    "recordType": "entity",
     "recordStatus": "new",
     "recordDetails": {
+      "isComponent": false,
       "entityType": {
-        "type": "registeredEntity"
+        "type": "registeredEntity",
+        "details": "Private limited company"
       },
       "name": "Acme Holdings Ltd",
-      "incorporatedInJurisdiction": {
+      "jurisdiction": {
         "name": "United Kingdom",
         "code": "GB"
       },
@@ -24,74 +28,108 @@
       "addresses": [
         {
           "type": "registered",
-          "address": "123 High Street, London, EC1A 1BB",
+          "address": "123 High Street, London",
           "postCode": "EC1A 1BB",
-          "country": "GB"
+          "country": {
+            "name": "United Kingdom",
+            "code": "GB"
+          }
         }
       ]
     },
+    "publicationDetails": {
+      "publicationDate": "2024-01-16",
+      "bodsVersion": "0.4",
+      "publisher": {
+        "name": "Example Register"
+      }
+    },
     "source": {
-      "type": "officialRegister",
+      "type": ["officialRegister"],
       "description": "UK Companies House PSC register",
       "url": "https://find-and-update.company-information.service.gov.uk/",
       "retrievedAt": "2024-01-15T10:30:00Z"
     }
   },
   {
-    "statementId": "openownership-register-person-001",
+    "statementId": "5a8f2c3e-9b14-4d6e-8f2a-7c1b0e4d9a62",
+    "declarationSubject": "acme-holdings-ltd",
     "statementDate": "2024-01-15",
-    "recordId": "jane-smith-record",
+    "recordId": "jane-smith",
+    "recordType": "person",
     "recordStatus": "new",
     "recordDetails": {
+      "isComponent": false,
       "personType": "knownPerson",
       "names": [
         {
-          "type": "individual",
+          "type": "legal",
           "fullName": "Jane Smith"
         }
       ],
       "nationalities": [
-        { "code": "GB", "name": "British" }
+        {
+          "name": "United Kingdom",
+          "code": "GB"
+        }
       ],
-      "birthDate": "1975-08-22"
+      "birthDate": "1975-08"
+    },
+    "publicationDetails": {
+      "publicationDate": "2024-01-16",
+      "bodsVersion": "0.4",
+      "publisher": {
+        "name": "Example Register"
+      }
     },
     "source": {
-      "type": "officialRegister",
+      "type": ["officialRegister"],
       "description": "UK Companies House PSC register",
       "url": "https://find-and-update.company-information.service.gov.uk/",
       "retrievedAt": "2024-01-15T10:30:00Z"
     }
   },
   {
-    "statementId": "openownership-register-relationship-001",
+    "statementId": "c3e7b1d4-2f6a-4b8c-9d0e-1a2b3c4d5e6f",
+    "declarationSubject": "acme-holdings-ltd",
     "statementDate": "2024-01-15",
-    "recordId": "acme-smith-ownership-record",
+    "recordId": "acme-holdings-ltd-jane-smith",
+    "recordType": "relationship",
     "recordStatus": "new",
     "recordDetails": {
-      "subject": {
-        "describedByEntityStatement": "openownership-register-entity-001"
-      },
-      "interestedParty": {
-        "describedByPersonStatement": "openownership-register-person-001"
-      },
+      "isComponent": false,
+      "subject": "acme-holdings-ltd",
+      "interestedParty": "jane-smith",
       "interests": [
         {
           "type": "shareholding",
           "directOrIndirect": "direct",
           "beneficialOwnershipOrControl": true,
-          "share": { "exact": 75.0 },
+          "share": {
+            "exact": 75
+          },
           "startDate": "2019-06-01"
         },
         {
           "type": "votingRights",
           "directOrIndirect": "direct",
           "beneficialOwnershipOrControl": true,
-          "share": { "exact": 75.0 }
+          "share": {
+            "exact": 75
+          },
+          "startDate": "2019-06-01"
         }
       ]
     },
+    "publicationDetails": {
+      "publicationDate": "2024-01-16",
+      "bodsVersion": "0.4",
+      "publisher": {
+        "name": "Example Register"
+      }
+    },
     "source": {
-      "type": "officialRegister",
+      "type": ["officialRegister"],
       "description": "UK Companies House PSC register",
       "url": "https://find-and-update.company-information.service.gov.uk/",
       "retrievedAt": "2024-01-15T10:30:00Z"
